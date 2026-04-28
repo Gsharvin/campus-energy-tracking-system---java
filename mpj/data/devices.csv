@@ -1,0 +1,10 @@
+1,Computer Lab PC Array,ELECTRICAL,Block A - Lab 101,3200.0,Desktop Computer,1,2024-01-15,ELECTRICAL
+2,Central AC Unit 1,HVAC,Block A - Ground Floor,4500.0,2 Ton HVAC,1,2024-01-15,HVAC
+3,Library LED Panels,LIGHTING,Library - All Floors,50.0,LED x40,1,2024-01-15,LIGHTING
+4,Projector Room B202,ELECTRICAL,Block B - Seminar Hall,350.0,Projector,1,2024-01-15,ELECTRICAL
+5,Staff Room AC,HVAC,Admin Block - 2nd Floor,2800.0,1.5 Ton HVAC,1,2024-01-15,HVAC
+6,Corridor Tube Lights,LIGHTING,Main Corridor,36.0,CFL x30,1,2024-01-15,LIGHTING
+7,Server Room,ELECTRICAL,Block C - Basement,6000.0,Server Rack,1,2024-01-15,ELECTRICAL
+8,Canteen AC,HVAC,Canteen Block,3500.0,2 Ton HVAC,1,2024-01-15,HVAC
+9,parking lights,LIGHTING,parking lot,20.0,,1,2024-01-01,LIGHTING
+10,lab,ELECTRICAL,203,25.0,,1,2024-01-01,ELECTRICAL
